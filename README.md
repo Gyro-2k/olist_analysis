@@ -34,7 +34,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 | olist_order_reviews_dataset.csv | Review scores and comments |
 | olist_products_dataset.csv | Product categories and dimensions |
 | olist_sellers_dataset.csv | Seller location data |
-| olist_geolocation_dataset.csv | Lat/lng coordinates by zip code |
+| olist_geolocation_dataset.csv | Lat/Long coordinates by zip code |
 | olist_product_category_name_translation.csv | Portuguese to English category names |
 
 ---
