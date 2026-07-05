@@ -28,7 +28,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 | File | Description |
 |---|---|
 | olist_orders_dataset.csv | Order lifecycle and status |
-| olist_order_items_dataset.csv | Line items: product, seller, price, freight |
+| olist_order_items_dataset.csv | products, sellers, price, freight |
 | olist_customers_dataset.csv | Customer location data |
 | olist_order_payments_dataset.csv | Payment type, installments, value |
 | olist_order_reviews_dataset.csv | Review scores and comments |
@@ -43,7 +43,6 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 - **SQL / PostgreSQL** — Data analysis and EDA using Joins, CTEs, Subqueries, Aggregate Functions
 - **pgAdmin 4** — PostgreSQL database management and query execution
 - **Power BI** — Interactive dashboard and data visualization
-- **DAX** — Calculated measures and time intelligence in Power BI
 - **Git & GitHub** — Version control and project sharing
 
 ---
@@ -51,8 +50,8 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 ## Skills Demonstrated
 - **SQL** — Joins, CTEs, Subqueries, GROUP BY, Aggregate Functions, Window Functions, INTERVAL arithmetic
 - **PostgreSQL** — Database querying and EDA on relational data
+- **ETL** - Extracted data, transformed it using SQL, and loaded results into Power BI for visualization
 - **Power BI** — Multi-page interactive dashboards with slicers, KPI cards, maps, pie charts, combo charts, and gauge visuals
-- **DAX & Time Intelligence** — YTD, PY (Prior Year), and dynamic measures using Calendar tables
 - **Business Intelligence** — Customer behavior analysis, sales trend analysis, delivery performance, and review sentiment
 
 ---
@@ -63,12 +62,10 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 
 **Questions answered:**
 1. What are the top 10 cities with the most customers?
-2. What are the top 10 states with the most customers?
-3. Which states do the top 10 customer cities belong to?
-4. What are the top 10 cities with the most sellers?
-5. What are the top 10 states with the most sellers?
-6. Which states do the top 10 seller cities belong to?
-7. Is there a geographic relationship between customers and sellers?
+2. Which states do the top 10 customer cities belong to?
+3. What are the top 10 cities with the most sellers?
+4. Which states do the top 10 seller cities belong to?
+5. Is there a geographic relationship between customers and sellers?
 
 **Key Insights:**
 - São Paulo city has the largest customer base with **15,540 customers**
@@ -76,7 +73,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 - São Paulo also leads in sellers with **694 sellers** — nearly 60% of all sellers nationally
 - There is a strong geographic correlation between customer and seller concentration — both are heavily concentrated in the Southeast region (SP, RJ, MG)
 
-📄 [SQL File — Customer and Seller Analysis](customers_and_sales_analysis.sql)
+📄 [SQL File — Customer and Seller Analysis](https://github.com/Gyro-2k/olist_analysis/blob/main/eda/customers_and_sales_analysis.sql)
 
 ---
 
@@ -85,10 +82,9 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 **Questions answered:**
 1. What is the average time for payment approval after purchase?
 2. What are the fastest and slowest delivery times?
-3. What is the average delivery time?
-4. What is the average difference between actual and estimated delivery?
-5. What is the distribution of review scores?
-6. What is the relationship between delivery time and review score?
+3. What is the average difference between actual and estimated delivery?
+4. What is the distribution of review scores?
+5. What is the relationship between delivery time and review score?
 
 **Key Insights:**
 - On average, payment is approved within **10 hours** of purchase
@@ -100,7 +96,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 - Orders delivered **late (>7 days after estimate)** average only **1.73 stars**
 - Clear correlation: the longer the delivery, the lower the review score
 
-📄 [SQL File — Delivery and Review Analysis](delivery_and_review_analysis.sql)
+📄 [SQL File — Delivery and Review Analysis](https://github.com/Gyro-2k/olist_analysis/blob/main/eda/delivery_and_review_analysis.sql)
 
 ---
 
@@ -108,11 +104,10 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 
 **Questions answered:**
 1. What are the top 10 most expensive and cheapest product categories by average price?
-2. What are the top 10 most ordered product categories?
-3. What is the distribution of payment installments?
-4. What are the total orders yearly and monthly?
-5. What is the total sales revenue yearly and monthly?
-6. What is the average freight paid by customers?
+2. What is the distribution of payment installments?
+3. What are the total orders yearly and monthly?
+4. What is the total sales revenue yearly and monthly?
+5. What is the average freight paid by customers?
 
 **Key Insights:**
 - **Computers** is the most expensive category with an average price of **R$ 1,098**
@@ -123,7 +118,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 - Revenue grew sharply from **R$ 0.05M in 2016** to **R$ 6.16M in 2017** and **R$ 7.39M in 2018**
 - Average freight charge per order: **R$ 19.99**
 
-📄 [SQL File — Sales and Revenue Analysis](sales_and_revenue_analysis.sql)
+📄 [SQL File — Sales and Revenue Analysis](https://github.com/Gyro-2k/olist_analysis/blob/main/eda/sales_and_revenue_analysis.sql)
 
 ---
 
@@ -132,7 +127,7 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 The Power BI Dashboard provides an interactive and visually compelling analysis of the Olist dataset across two pages.
 
 ### Page 1 — Overview
-![Overview Dashboard](overview_dashboard.png)
+![Overview Dashboard](https://github.com/Gyro-2k/olist_analysis/blob/main/visuals/olist_dashboard_overview.jpg)
 
 **Visuals included:**
 - 5 KPI Cards — Revenue, Total Orders, Number of Customers, Number of Sellers, Average Review Score
@@ -140,10 +135,10 @@ The Power BI Dashboard provides an interactive and visually compelling analysis 
 - Revenue vs Revenue PY gauge chart
 - Review Score pie chart
 - Sales YTD and Orders YTD dual-axis line chart
-- Interactive slicers — Year, Order Status, Customer State
+- Interactive slicers - Year, Order Status, Customer State
 
 ### Page 2 — Order Analysis
-![Order Analysis Dashboard](order_analysis_dashboard.png)
+![Order Analysis Dashboard](https://github.com/Gyro-2k/olist_analysis/blob/main/visuals/olist_dashboard_order_analysis.jpg)
 
 **Visuals included:**
 - Orders by State map (bubble map of Brazil)
