@@ -67,6 +67,8 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 4. Which states do the top 10 seller cities belong to?
 5. Is there a geographic relationship between customers and sellers?
 
+![Most Customers by City](https://github.com/Gyro-2k/olist_analysis/blob/main/visuals/customers_by_city.jpg)
+
 **Key Insights:**
 - São Paulo city has the largest customer base with **15,540 customers**
 - The state of São Paulo dominates with **41.7% of all customers**
@@ -85,6 +87,8 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 3. What is the average difference between actual and estimated delivery?
 4. What is the distribution of review scores?
 5. What is the relationship between delivery time and review score?
+
+![Ratings Distribution](https://github.com/Gyro-2k/olist_analysis/blob/main/visuals/ratings_distribution.jpg)
 
 **Key Insights:**
 - On average, payment is approved within **10 hours** of purchase
@@ -108,6 +112,8 @@ The dataset contains **100K e-commerce orders from 2016 to 2018**, spanning mult
 3. What are the total orders yearly and monthly?
 4. What is the total sales revenue yearly and monthly?
 5. What is the average freight paid by customers?
+
+![Payments Distribution](https://github.com/Gyro-2k/olist_analysis/blob/main/visuals/payments_distribution.jpg)
 
 **Key Insights:**
 - **Computers** is the most expensive category with an average price of **R$ 1,098**
